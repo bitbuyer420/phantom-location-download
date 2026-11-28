@@ -1,5 +1,5 @@
-# Phantom downloads
+# Phantom distribution archive
 
-Download Phantom for Apple Silicon at https://phantom-location.vercel.app/
+Public installer downloads have ended. See [Phantom membership status](https://ctwebsolutions.com/resources#phantom) for current availability. Checkout is not open yet.
 
-Verified release files and SHA-256 checksums are available in Releases.
+Historical release notes are kept for reference.
